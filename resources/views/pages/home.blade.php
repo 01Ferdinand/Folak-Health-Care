@@ -17,14 +17,14 @@
                     <svg class="w-4 h-4 mr-2" fill="currentColor" viewBox="0 0 24 24">
                         <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
                     </svg>
-                    Empowering Lives Since 2015
+                    Adult Social Day Program · Somerset, NJ
                 </div>
                 <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 mb-6 leading-tight">
-                    Building Brighter Futures Through
-                    <span class="text-transparent bg-clip-text bg-gradient-to-r from-emerald-600 to-blue-600"> Community & Care</span>
+                    Folak Healthcare<br>
+                    <span class="text-transparent bg-clip-text bg-gradient-to-r from-emerald-600 to-blue-600"> Where every adult belongs.</span>
                 </h1>
                 <p class="text-lg md:text-xl text-gray-600 mb-8 leading-relaxed">
-                    Folak Healthcare provides compassionate, person-centered programs for adults with intellectual and developmental disabilities, fostering independence, well-being, and meaningful social connections.
+                    Helping adults with developmental and intellectual disabilities live meaningful, independent, and socially connected lives — through compassionate support and engaging programs.
                 </p>
                 <div class="flex flex-col sm:flex-row gap-4">
                     <a href="{{ route('programs') }}" class="inline-flex items-center justify-center px-8 py-4 bg-emerald-600 text-white rounded-lg font-medium hover:bg-emerald-700 transition-colors shadow-md hover:shadow-lg">
@@ -49,8 +49,8 @@
                                 </svg>
                             </div>
                             <div>
-                                <div class="text-2xl font-bold text-gray-900">500+</div>
-                                <div class="text-sm text-gray-600">Participants Served</div>
+                                <div class="text-2xl font-bold text-gray-900">80+</div>
+                                <div class="text-sm text-gray-600">Individuals Served</div>
                             </div>
                         </div>
                         <div class="flex items-center space-x-3">
@@ -60,8 +60,8 @@
                                 </svg>
                             </div>
                             <div>
-                                <div class="text-2xl font-bold text-gray-900">15+</div>
-                                <div class="text-sm text-gray-600">Programs Offered</div>
+                                <div class="text-2xl font-bold text-gray-900">1:6</div>
+                                <div class="text-sm text-gray-600">Group Ratio</div>
                             </div>
                         </div>
                         <div class="flex items-center space-x-3">
@@ -71,8 +71,8 @@
                                 </svg>
                             </div>
                             <div>
-                                <div class="text-2xl font-bold text-gray-900">25+</div>
-                                <div class="text-sm text-gray-600">Dedicated Staff</div>
+                                <div class="text-2xl font-bold text-gray-900">6</div>
+                                <div class="text-sm text-gray-600">NJ Counties</div>
                             </div>
                         </div>
                     </div>
@@ -88,7 +88,9 @@
         <div class="max-w-3xl mx-auto text-center">
             <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-6">Our Mission</h2>
             <p class="text-lg text-gray-700 leading-relaxed">
-                At Folak Healthcare, we are dedicated to empowering adults with intellectual and developmental disabilities to achieve their fullest potential. Through comprehensive programs, therapeutic support, and community engagement, we promote independence, personal growth, and social inclusion in a safe, nurturing environment.
+                At Folak Healthcare, our social program is to empower adults with intellectual and developmental disabilities by providing innovative programs that promote independence, social engagement, personal well-being. <br>
+                Through structured activities, community involvement, and skill-building programs, we work to enhance the physical and behavioural health of our participants while encouraging meaningful social connections. <br>
+                We are dedicated to fostering a sense of achievement and self-sufficiency in every individual we serve.
             </p>
         </div>
     </div>
@@ -105,10 +107,14 @@
         <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
             @php
             $values = [
-                ['icon' => '🤝', 'title' => 'Compassion', 'description' => 'We approach every individual with empathy, respect, and understanding.'],
-                ['icon' => '🌟', 'title' => 'Empowerment', 'description' => 'We believe in unlocking potential and fostering independence.'],
+                ['icon' => '🤝', 'title' => 'Respect & Compassion', 'description' => 'We approach every individual with empathy, respect, and understanding.'],
+                ['icon' => '🌟', 'title' => 'Personal Growth', 'description' => 'Goals tailored to each person — celebrating progress, not perfection..'],
                 ['icon' => '🎯', 'title' => 'Excellence', 'description' => 'We deliver high-quality, evidence-based programs and support.'],
-                ['icon' => '💙', 'title' => 'Inclusion', 'description' => 'We create welcoming spaces where everyone belongs and thrives.']
+                ['icon' => '💙', 'title' => 'Inclusion', 'description' => 'We create welcoming spaces where everyone belongs and thrives.'],
+                ['icon' => '🤝', 'title' => 'Community Integration', 'description' => 'Real participation in the wider community through outings, work, and play.'],
+                ['icon' => '🌟', 'title' => 'Empowerment', 'description' => 'We equip every adult with the tools, voice, and confidence to lead their own life.'],
+                ['icon' => '🎯', 'title' => 'Independence', 'description' => 'Daily routines and skill-building that nurture self-reliance and choice.'],
+                ['icon' => '💙', 'title' => 'Safe & Structured Support', 'description' => 'A reliable environment with clear routines and trained, caring staff.']
             ];
             @endphp
             
@@ -126,28 +132,28 @@
 <!-- Testimonials -->
 <section class="py-16 bg-gradient-to-br from-emerald-50 to-blue-50">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="text-center mb-12">
-            <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">What People Say</h2>
-            <p class="text-lg text-gray-600">Real stories from our community</p>
+        <div class="text-center mb-12 items-center justify-center">
+            <p class="text-lg text-gray-700">How it works</p>
+            <h2 class="text-3xl md:text-4xl font-bold text-blue-800 mb-4">A journey built with you</h2>
         </div>
         
-        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
             @php
             $testimonials = [
-                ['name' => 'Sarah Mitchell', 'role' => 'Parent & Caregiver', 'content' => 'Folak Healthcare has transformed my son\'s life. The Independent Living Skills program gave him the confidence to do things I never thought possible. The staff truly care about each individual\'s growth.'],
-                ['name' => 'Michael Chen', 'role' => 'Program Participant', 'content' => 'I love coming to the Community Engagement activities. I\'ve made so many friends and learned new skills. The team makes everyone feel welcome and supported.'],
-                ['name' => 'Rebecca Thompson', 'role' => 'Family Member', 'content' => 'The therapeutic support services have been invaluable for my sister. The personalized approach and professional care have helped her achieve goals we set together. Highly recommend Folak Healthcare.']
+                ['number' => '01', 'title' => 'Welcome & Discovery', 'content' => 'We meet to learn about goals, interests, support needs, and what makes each person unique.'],
+                ['number' => '02', 'title' => 'Personalized Plan', 'content' => 'Together with families, we build a plan focused on growth, joy, and independence.'],
+                ['number' => '03', 'title' => 'Engaging Daily Programs', 'content' => 'Activities, community outings, and skill-building tailored to each participant.'],
+                ['number' => '04', 'title' => 'Ongoing Growth', 'content' => 'We celebrate milestones, adapt to changes, and keep building meaningful lives.']
             ];
             @endphp
             
             @foreach($testimonials as $testimonial)
             <div class="bg-white rounded-xl shadow-md p-6 relative">
-                <div class="text-5xl text-emerald-200 mb-4">"</div>
-                <p class="text-gray-700 mb-6 italic">{{ $testimonial['content'] }}</p>
+                <div class="bg-emerald-500 rounded-full w-10 h-10 flex items-center justify-center text-1.5xl text-gray-900 mb-1">{{ $testimonial['number'] }}</div>
                 <div>
-                    <div class="font-semibold text-gray-900">{{ $testimonial['name'] }}</div>
-                    <div class="text-sm text-gray-600">{{ $testimonial['role'] }}</div>
+                    <div class="font-bold text-lg text-gray-900 py-3">{{ $testimonial['title'] }}</div>
                 </div>
+                <p class="text-gray-700 mb-6 italic">{{ $testimonial['content'] }}</p>
             </div>
             @endforeach
         </div>

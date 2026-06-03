@@ -3,11 +3,17 @@
 use App\Http\Controllers\AdminController;
 use App\Http\Controllers\EnquiryController;
 use App\Http\Controllers\ProgramController;
-use Illuminate\Support\Facades\Auth;
+use App\Http\Controllers\BlogController;
 use Illuminate\Support\Facades\Route;
+use Illuminate\Support\Facades\Auth;
 
+/*
+|--------------------------------------------------------------------------
+| Web Routes
+|--------------------------------------------------------------------------
+*/
 
-
+// Public Pages
 Route::get('/', function () {
     return view('pages.home');
 })->name('home');
@@ -15,7 +21,6 @@ Route::get('/', function () {
 Route::get('/about', function () {
     return view('pages.about');
 })->name('about');
-
 
 Route::get('/programs', [ProgramController::class, 'index'])->name('programs');
 Route::get('/programs/{program}', [ProgramController::class, 'show'])->name('programs.show');
@@ -30,8 +35,16 @@ Route::get('/resources', function () {
 // Authentication Routes
 // Auth::routes(['register' => false]); // Disable registration for MVP
 
+// Logout route (explicit for clarity)
+Route::post('/logout', function() {
+    Auth::logout();
+    request()->session()->invalidate();
+    request()->session()->regenerateToken();
+    return redirect('/');
+})->name('logout');
+
 // Admin Routes (Protected)
-Route::middleware(['auth'])->prefix('admin')->name('admin.')->group(function () {
+Route::prefix('admin')->name('admin.')->group(function () {
     Route::get('/dashboard', [AdminController::class, 'dashboard'])->name('dashboard');
     
     // Enquiries Management

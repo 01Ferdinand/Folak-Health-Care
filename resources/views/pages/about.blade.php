@@ -23,13 +23,13 @@
                 <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-6">Our Mission</h2>
                 <div class="space-y-4">
                     <p class="text-gray-700">
-                        Folak Healthcare is dedicated to empowering adults with intellectual and developmental disabilities through comprehensive, person-centered programs that promote independence, well-being, and social inclusion.
+                        Folak Healthcare Social Program is to empower adults with intellectual and developmental disabilities by providing innovative programs that promote independence, social engagement, personal well-being.
                     </p>
                     <p class="text-gray-700">
-                        We believe that every individual deserves access to quality support services that honor their unique strengths, aspirations, and potential. Our holistic approach combines therapeutic interventions, life skills development, community engagement, and creative expression to foster personal growth and meaningful connections.
+                        Through structured activities, community involvement, and skill-building programs, we work to enhance the physical and behavioural health of our participants while encouraging meaningful social connections.
                     </p>
                     <p class="text-gray-700">
-                        Through compassionate care, evidence-based practices, and a deep commitment to dignity and respect, we create opportunities for individuals to achieve their goals, build lasting relationships, and participate fully in their communities.
+                        We are dedicated to fostering a sense of achievement and self-sufficiency in every individual we serve.
                     </p>
                 </div>
             </div>

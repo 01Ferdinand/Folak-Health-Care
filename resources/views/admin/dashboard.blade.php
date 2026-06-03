@@ -9,7 +9,7 @@
         <div class="flex justify-between items-center">
             <div>
                 <h1 class="text-3xl md:text-4xl font-bold mb-2">Admin Dashboard</h1>
-                <p class="text-lg opacity-90">Welcome back, {{ Auth::user()->name }}</p>
+                <p class="text-lg opacity-90">Welcome back, Admin</p>
             </div>
             <form method="POST" action="{{ route('logout') }}">
                 @csrf
